@@ -1,0 +1,20 @@
+# Build output
+bin/
+obj/
+publish/
+
+# IDE / local tooling
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Private settings: the distributor's catalog API address (see scraper.settings.example.json)
+scraper.settings.json
+
+# Local runs (CSV, catalogo.json and downloaded images)
+salida/
+catalogo.json
+*.tmp
+imagenes/
+*.csv
