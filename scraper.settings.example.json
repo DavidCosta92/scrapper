@@ -1,0 +1,4 @@
+{
+  "CatalogApiBaseUrl": "https://example.com/path/to/catalog-api/",
+  "WholesaleFactor": 1.0
+}
